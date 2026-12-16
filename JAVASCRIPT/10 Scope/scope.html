@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let globalvar = "hii i am global variable"
+        function greet(){
+            let localvar = "hii i am local variable"
+
+            if (true){
+                let blockvar = "hii i am inside block"
+
+
+                console.log(globalvar)//can we called from anywhere
+            
+                console.log(localvar)//yes
+                console.log(blockvar)//yes
+            }
+            // console.log(globalvar)// can we called from anywhere
+            // console.log(localvar)//yes
+            // console.log(blockvar)//error
+        }
+        // console.log(globalvar)// can we called from anywhere
+        //     console.log(localvar)//error
+        //     console.log(blockvar)//error
+greet()
+
+    </script>
+</body>
+</html>
